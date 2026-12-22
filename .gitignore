@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
