@@ -59,3 +59,16 @@ The Packet Tracer environment demonstrates routed connectivity between the simul
 ## Disclaimer
 
 NetGuard uses a fictional organisation and an isolated lab environment for educational and portfolio purposes. Configurations and results should be validated in the lab before being used in a production network.
+
+
+## Documentation
+
+- [Project requirements and delivery status](docs/architecture/project-requirements.md)
+- [Network architecture diagram](docs/architecture/network-architecture.md)
+- [IP addressing plan](docs/network-design/ip-addressing.md)
+- [WireGuard and Wireshark analysis](docs/security/wireshark-analysis.md)
+- [Testing and validation record](docs/testing/testing-and-validation.md)
+
+## Evidence
+
+The `.pcapng` files in `evidence/screenshots/` are Wireshark packet captures. Open them in Wireshark; they are not image screenshots.
