@@ -1,0 +1,50 @@
+NETGUARD FIREWALL SECURITY TEST RESULTS
+Date: 25 December 2026
+Scanner: Nmap 7.993
+Target: Ubuntu VPN Server
+
+1. TCP PORT SCAN
+Target: 192.168.56.2
+
+22/tcp     OPEN       SSH
+8080/tcp   CLOSED     HTTP
+51820/tcp  CLOSED     Unknown (TCP)
+
+2. UDP PORT SCAN
+Target: 192.168.56.2
+
+51820/udp  OPEN|FILTERED
+
+Interpretation:
+WireGuard uses UDP port 51820. Nmap could not distinguish
+between an open and filtered UDP port. A successful WireGuard
+handshake provides additional evidence that the VPN is working.
+
+3. MANAGEMENT ACCESS TEST
+Target: 192.168.56.2
+
+22/tcp     OPEN
+2222/tcp   CLOSED
+
+Interpretation:
+SSH is accessible through the host-only management interface.
+Port 2222 is not exposed through that interface.
+
+4. FIREWALL CONFIGURATION
+
+UFW active.
+Default incoming policy: deny.
+Default outgoing policy: allow.
+WireGuard UDP 51820 allowed.
+SSH allowed on enp0s8.
+VPN-to-LAN forwarding allowed through br-lan.
+Obsolete host-only forwarding rules removed.
+
+5. LIMITATIONS
+
+Nmap UDP open|filtered does not conclusively prove that
+port 51820 is open. WireGuard handshake verification
+provides supporting evidence.
+
+The Packet Tracer network is separate from the VirtualBox
+VPN environment.
