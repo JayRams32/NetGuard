@@ -1,38 +1,61 @@
 # NetGuard
 
-Enterprise Network Infrastructure, Cloud and Security Management.
+**Enterprise Network Infrastructure, Cloud and Security Lab**
 
-NetGuard is a practical enterprise infrastructure project
-designed around a fictional organisation, NexaTech Solutions.
+NetGuard is a hands-on enterprise networking and security portfolio project built around a fictional organisation, NexaTech Solutions. It demonstrates how a multi-site business network can be designed, segmented, secured and tested using practical infrastructure tools.
 
-## Project Objectives
+## Lab Environment
 
-- Enterprise LAN and WAN design
-- IPv4 addressing and subnetting
-- VLANs and routing
-- VPN connectivity
-- Firewall configuration
-- Cybersecurity and network monitoring
-- Microsoft Azure integration
-- IT support and incident management
+The project models:
+- Pretoria headquarters
+- Johannesburg branch
+- Remote VPN access
+- A planned Microsoft Azure cloud environment
 
-## Technology Stack
+## Implemented
 
-Cisco Packet Tracer, pfSense, WireGuard, Microsoft Azure,
-Ubuntu Server, Python, FastAPI, PostgreSQL and Wireshark.
+- IPv4 subnetting and addressing plans for both office locations.
+- Departmental VLAN design and segmentation.
+- Inter-VLAN routing and DHCP configuration in Cisco Packet Tracer.
+- Routed connectivity between the simulated office networks.
+- Ubuntu Server deployment for the WireGuard VPN.
+- WireGuard remote-access VPN using the `wg0` interface and UDP port `51820`.
+- UFW firewall rules to control server access and VPN traffic.
+- Wireshark packet captures saved in PCAPNG format.
+- Technical documentation for the network design, addressing plan and packet analysis.
 
-## Project Locations
+## Technology
 
-- Pretoria Headquarters
-- Johannesburg Branch
-- Remote Employees
-- Microsoft Azure Cloud
+| Area | Tools |
+|---|---|
+| Network simulation | Cisco Packet Tracer |
+| Server | Ubuntu Server |
+| VPN | WireGuard |
+| Firewall | UFW |
+| Packet analysis | Wireshark |
+| Version control | Git and GitHub |
 
-## Project Status
+## Planned Extensions
 
-Phase 1: Network design and documentation - In progress.
+The following are project objectives, not yet represented as completed implementation:
+- Microsoft Azure virtual network integration.
+- Centralised network monitoring dashboard.
+- Automated monitoring and alerting.
+- IT support and incident-management functionality.
+- Further firewall policy and security testing.
+- A dedicated site-to-site VPN between office networks, if required by the final architecture.
+
+## Important Architecture Note
+
+The Packet Tracer environment demonstrates routed connectivity between the simulated office networks. The WireGuard implementation is a separate remote-access VPN lab hosted on Ubuntu Server. It should not be described as an encrypted site-to-site tunnel between the Packet Tracer offices.
+
+## Repository Structure
+
+- `docs/architecture/` — project requirements and architecture documentation.
+- `docs/network-design/` — network addressing and design documentation.
+- `docs/security/` — security and Wireshark analysis documentation.
+- `evidence/` — practical lab evidence, including packet captures.
 
 ## Disclaimer
 
-This project uses a fictional organisation and an isolated
-lab environment for educational and portfolio purposes.
+NetGuard uses a fictional organisation and an isolated lab environment for educational and portfolio purposes. Configurations and results should be validated in the lab before being used in a production network.
